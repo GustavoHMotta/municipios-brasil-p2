@@ -1,0 +1,82 @@
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+select, button {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: var(--borda-radius);
+}
+
+select {
+    border: 1px solid #ccc;
+    background-color: var(--cor-branco);
+}
+
+button {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-secundaria);
+}
+
+.lista-municipios {
+    list-style: none;
+    padding: 0;
+}
+
+.municipio {
+    background-color: var(--cor-branco);
+    padding: 16px;
+    margin-bottom: 10px;
+    border-radius: var(--borda-radius);
+}
+
+.detalhe {
+    background-color: var(--cor-branco);
+    padding: 24px;
+    border-radius: var(--borda-radius);
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.detalhe h2 {
+    color: var(--cor-primaria);
+    font-size: 26px;
+}
+
+.detalhe p {
+    padding: 12px;
+    background-color: var(--cor-fundo);
+    border-radius: var(--borda-radius);
+}
+
+.municipio a {
+    display: block;
+    text-decoration: none;
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+.detalhe {
+    background-color: var(--cor-branco);
+    padding: 24px;
+    border-radius: var(--borda-radius);
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.detalhe h2 {
+    color: var(--cor-primaria);
+    font-size: 26px;
+}
+
+.detalhe p {
+    padding: 12px;
+    background-color: var(--cor-fundo);
+    border-radius: var(--borda-radius);
+}
