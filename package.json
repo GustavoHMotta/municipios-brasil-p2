@@ -13,5 +13,10 @@
     "@vitejs/devtools-rolldown": "^0.8.3",
     "@vitejs/devtools-vite": "^0.8.3",
     "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/preferences": "^9.0.2"
   }
 }
